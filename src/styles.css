@@ -1,0 +1,36 @@
+:root{--escuro:#1f1924;--azul:#708cff;--branco:#fff;--superficie:#302f4f;--borda:#4d4651;--cinza:#d2d1d4;
+--titulo:"Lexend Deca","Montserrat",sans-serif;--texto:"Montaser Arabic","Montserrat",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--escuro);color:var(--branco);font-family:var(--texto);line-height:1.55;
+padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+.app{max-width:480px;margin:0 auto;padding:1.25rem 1rem 2rem;min-height:100vh;display:flex;flex-direction:column}
+header{position:relative;margin-bottom:1rem}
+.subtitulo{font-family:var(--titulo);font-weight:300;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem;margin:0}
+.titulo{font-family:var(--titulo);font-weight:800;text-transform:lowercase;color:var(--azul);font-size:2rem;line-height:1.05;margin:.1em 0 .3em}
+h2{font-family:var(--titulo);font-weight:800;text-transform:lowercase;color:var(--azul);font-size:1.35rem;margin:0 0 .6rem}
+main{flex:1}
+nav{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:1rem}
+nav button{font-family:var(--titulo);text-transform:lowercase;background:none;color:var(--branco);border:1px solid var(--borda);padding:.45em 1em;border-radius:0;cursor:pointer}
+nav button[aria-current=true]{background:var(--azul);border-color:var(--azul);color:var(--escuro);font-weight:600}
+.cartao{background:var(--superficie);border:1px solid var(--borda);padding:1.1rem;margin-bottom:1rem}
+.botao{font-family:var(--titulo);font-weight:600;text-transform:lowercase;background:var(--azul);color:var(--escuro);border:0;border-radius:0;padding:.7em 1.6em;cursor:pointer;font-size:1rem;text-decoration:none;display:inline-block}
+.botao:hover{background:var(--cinza)}.botao:disabled{opacity:.5;cursor:wait}
+.botao.sec{background:none;color:var(--branco);border:1px solid var(--azul)}
+.link{background:none;border:0;color:var(--azul);font-family:var(--titulo);cursor:pointer;text-decoration:underline;padding:0}
+header .link{position:absolute;right:0;top:.2rem}
+a{color:var(--azul)}
+.campo{display:block;margin-bottom:.8rem}.campo span{display:block;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.2rem}
+input,select{width:100%;font:inherit;padding:.65em .7em;background:var(--escuro);color:var(--branco);border:1px solid var(--cinza);border-radius:0}
+input:focus,select:focus,button:focus-visible,a:focus-visible{outline:3px solid var(--azul);outline-offset:2px}
+.codigo-in{font-family:var(--titulo);font-size:2rem;letter-spacing:.35em;text-align:center}
+.check{display:flex;gap:.6rem;align-items:flex-start;font-size:.85rem;margin-bottom:1rem}.check input{width:auto;margin-top:.25rem}
+.msg{padding:.6rem .8rem;margin:.6rem 0;border-left:4px solid var(--azul);background:var(--escuro)}.msg.erro{border-color:var(--cinza)}
+.circulos{display:flex;flex-wrap:wrap;gap:.6rem;margin:.8rem 0}
+.circulo{position:relative;width:52px;height:52px;border-radius:50%;border:2px dashed var(--cinza);display:grid;place-items:center;overflow:hidden;font-family:var(--titulo);font-size:.9rem}
+.circulo img{width:100%;height:100%;object-fit:cover;opacity:.55}
+.circulo.feito{border:3px solid var(--azul);background:rgba(112,140,255,.25)}.circulo.feito img{opacity:1}
+.circulo .ok{position:absolute;right:-1px;bottom:-1px;background:var(--azul);color:var(--escuro);width:20px;height:20px;border-radius:50%;font-size:.75rem;display:grid;place-items:center}
+.codigo-gerado{font-family:var(--titulo);font-weight:800;font-size:3rem;letter-spacing:.2em;text-align:center;color:var(--azul)}
+.linha{display:flex;justify-content:space-between;align-items:center;gap:.6rem;padding:.6rem 0;border-bottom:1px solid var(--borda)}
+.pequeno{font-size:.85rem;color:var(--cinza)}
+footer{margin-top:2rem;font-size:.8rem;color:var(--cinza);text-align:center}footer p{margin:.2rem 0}

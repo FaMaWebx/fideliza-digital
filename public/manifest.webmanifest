@@ -1,0 +1,10 @@
+{
+  "name": "Fideliza Digital",
+  "short_name": "Fideliza",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1f1924",
+  "theme_color": "#1f1924",
+  "lang": "pt-BR",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
